@@ -2,4 +2,4 @@ Welcome to the Brofiler wiki!
 
 ## Index
 
-Brofiler
+[Brofiler](https://github.com/GuillemArman/Brofiler/wiki/Brofiler)
