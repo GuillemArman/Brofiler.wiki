@@ -6,5 +6,5 @@ these are some questions that will be answered on my research about Brofiler.
 
 ## Index
 
-[Overview](https://github.com/GuillemArman/Brofiler/wiki/Brofiler)
-[Tutorial](https://github.com/GuillemArman/Brofiler/wiki/Tutorial)
+* [Overview](https://github.com/GuillemArman/Brofiler/wiki/Brofiler)
+* [Tutorial](https://github.com/GuillemArman/Brofiler/wiki/Tutorial)
