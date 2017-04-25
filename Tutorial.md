@@ -49,7 +49,7 @@ Add some profiling categories to your code (colorized counters).
 ```c++
 #include "Brofiler.h"
 
-//There is a lot of predefined standard colors
+//There is a lot of predefined standard colors, more than 100.
 void Engine::UpdateLogic()
 { BROFILER_CATEGORY( "UpdateLogic", Profiler::Color::Orchid )
   
