@@ -1,3 +1,6 @@
+**On this chapter you can learn how to implement Brofiler on your engine following the next steps:**
+
+
 ### Step 1: Download
 Download and unzip archive with precompiled libraries:
 * Brofiler.exe (GUI for visualizing results)
